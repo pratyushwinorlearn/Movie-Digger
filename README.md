@@ -1,11 +1,14 @@
-## Dataset
+# Movie Digger
 
-This project uses the MovieLens dataset.
+Movie Digger is a Jupyter notebook for finding movies by title and exploring recommendations from MovieLens ratings.
 
-Download the dataset from:
-https://grouplens.org/datasets/movielens/
+## Run the notebook
 
-Place the following files in the project root:
+1. Download [MovieLens 25M](https://www.grouplens.org/datasets/movielens/25m/) and extract `movies.csv` and `ratings.csv` from the same archive into the repository root. The repository includes `movies.csv` and ignores `ratings.csv` in Git.
+2. From the repository root, install the Python dependencies in the environment you use for Jupyter.
 
-- movies.csv
-- ratings.csv
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. Open [movie_recommendations.ipynb](movie_recommendations.ipynb) in Jupyter and run the cells in order.
